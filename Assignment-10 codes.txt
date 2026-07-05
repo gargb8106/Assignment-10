@@ -1,0 +1,1156 @@
+Assignment - 10
+                                              
+                                 OBJECT ORIENTED PROGRAMMING (C++ PROGRAMS)
+                                        
+
+1. Hello World
+
+#include<iostream.h>
+
+#include<conio.h>
+
+void main()
+{
+    clrscr();
+    
+    cout<<"Hello World";
+    
+    getch();
+}
+
+
+Output
+
+Hello World
+
+
+2. Input/Output
+
+#include<iostream.h>
+
+#include<conio.h>
+
+void main()
+{
+    int x;
+    clrscr();
+
+    cout<<"Enter a number: ";
+    cin>>x;
+
+    cout<<"The no. is: "<<x;
+
+    getch();
+}
+
+Output
+Enter a number: 15
+
+The no. is: 15
+
+
+
+3. Swap Two Numbers (Using Temp)
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int a,b,temp;
+    clrscr();
+
+    cout<<"Enter two numbers: ";
+    cin>>a>>b;
+
+    temp=a;
+    a=b;
+    b=temp;
+
+    cout<<"After Swapping:"<<endl;
+    cout<<"a = "<<a<<endl;
+    cout<<"b = "<<b;
+
+    getch();
+}
+
+Output
+Enter two numbers: 
+12
+13
+
+After Swapping:
+a = 13
+b = 12
+
+4. Swap Two Numbers (Without Temp)
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int a,b;
+    clrscr();
+
+    cout<<"Enter two numbers: ";
+    cin>>a>>b;
+
+    a=a+b;
+    b=a-b;
+    a=a-b;
+
+    cout<<"After Swapping:"<<endl;
+    cout<<"a = "<<a<<endl;
+    cout<<"b = "<<b;
+
+    getch();
+}
+
+
+Output
+
+Enter two numbers: 14 15
+
+After Swapping:
+a = 15
+b = 14
+
+5. Prime Number
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int n,i,find=0;
+    clrscr();
+
+    cout<<"Enter a number: ";
+    cin>>n;
+
+    for(i=2;i<n;i++)
+    {
+        if(n%i==0)
+        {
+            find=1;
+            break;
+        }
+    }
+
+    if(find==0 && n>1)
+        cout<<"It is a Prime Number";
+    else
+        cout<<"Not Prime Number";
+
+    getch();
+}
+
+Output
+
+Enter a number: 9
+It is a Prime Number
+
+6. Factorial
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int n,i,fact=1;
+clrscr();
+
+    cout<<"Enter a number: ";
+    cin>>n;
+
+    for(i=1;i<=n;i++)
+        fact=fact*i;
+
+    cout<<"Factorial = "<<fact;
+
+    getch();
+}
+
+
+Output
+
+Enter a number: 4
+Factorial = 24
+
+7. Even or Odd
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int n;
+    clrscr();
+
+    cout<<"Enter a number: ";
+    cin>>n;
+
+    if(n%2==0)
+        cout<<"Even Number";
+    else
+        cout<<"Odd Number";
+
+    getch();
+}
+
+Output
+Enter a number: 14
+Even Number
+
+8. Leap Year Checker
+
+#include<iostream.h>
+#include<conio.h>
+void main()
+{
+    int year;
+    clrscr();
+
+ cout<<"Enter Year: ";
+    cin>>year;
+
+    if((year%400==0)||((year%4==0)&&(year%100!=0)))
+        cout<<"It ia a Leap Year";
+    else
+        cout<<"Not a Leap Year";
+
+    getch();
+}
+
+Output
+
+Enter Year: 2024
+It is a Leap Year
+
+9. Calculator
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    float a,b;
+    char op;
+
+    clrscr();
+
+    cout<<"Enter first number: ";
+    cin>>a;
+
+    cout<<"Enter operator : ";
+    cin>>op;
+
+    cout<<"Enter second number: ";
+    cin>>b;
+
+    switch(op)
+    {
+        case '+': cout<<"Answer is = "<<a+b; break;
+        
+        case '-': cout<<"Answer is = "<<a-b; break;
+        
+        case '*': cout<<"Answer is = "<<a*b; break;
+        
+        case '/': cout<<"Answer is = "<<a/b; break;
+        
+        default : cout<<"Invalid Operator";
+    }
+
+    getch();
+}
+
+
+Output
+
+Enter first number: 20
+
+Enter operator : *
+
+Enter second number: 5
+
+Answer is = 100
+
+
+10. Reverse a Number
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int n,rev=0,rem;
+    clrscr();
+
+    cout<<"Enter a number: ";
+    cin>>n;
+
+    while(n!=0)
+    {
+        rem=n%10;
+        rev=rev*10+rem;
+        n=n/10;
+    }
+
+    cout<<"Reverse Number = "<<rev;
+
+    getch();
+}
+
+
+Output
+
+Enter a number: 56789
+
+Reverse Number = 98765
+
+11. Palindrome Number
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int n,temp,rev=0,rem;
+    clrscr();
+
+    cout<<"Enter a number: ";
+    cin>>n;
+
+    temp=n;
+
+    while(n!=0)
+    {
+        rem=n%10;
+        rev=rev*10+rem;
+        n=n/10;
+    }
+
+    if(temp==rev)
+        cout<<"It is a Palindrome ";
+    else
+        cout<<"Not a Palindrome ";
+
+    getch();
+}
+
+Output
+
+Enter a number: 141
+
+It is a Palindrome 
+
+12. Leap Year Checker
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int year;
+    clrscr();
+
+    cout<<"Enter Year: ";
+    cin>>year;
+
+    if((year%400==0)||((year%4==0)&&(year%100!=0)))
+        cout<<"Is a Leap Year";
+    else
+        cout<<"Not a Leap Year";
+
+    getch();
+}
+
+
+Output
+
+Enter Year: 2024
+Is a Leap Year
+
+
+
+13. Calculator
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    float a,b;
+    char op;
+
+    clrscr();
+
+    cout<<"Enter first number: ";
+    cin>>a;
+
+    cout<<"Enter operator (+,-,*,/): ";
+    cin>>op;
+
+    cout<<"Enter second number: ";
+    cin>>b;
+
+    switch(op)
+    {
+        case '+':
+            cout<<"Answer = "<<a+b;
+            break;
+
+        case '-':
+            cout<<"Answer = "<<a-b;
+            break;
+
+        case '*':
+            cout<<"Answer = "<<a*b;
+            break;
+
+        case '/':
+            cout<<"Answer = "<<a/b;
+            break;
+
+        default:
+            cout<<"Invalid Operator";
+    }
+
+    getch();
+}
+
+
+Output
+
+Enter first number: 1
+Enter operator : +
+Enter second number: 3
+
+Answer = 4
+
+14. Reverse a Number
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int n,rev=0,rem;
+    clrscr();
+
+    cout<<"Enter a number: ";
+    cin>>n;
+
+    while(n!=0)
+    {
+        rem=n%10;
+        rev=rev*10+rem;
+        n=n/10;
+    }
+
+    cout<<"Reverse Number = "<<rev;
+
+    getch();
+}
+
+Output
+
+Enter a number: 12345
+
+Reverse Number = 54321
+
+17. Fibonacci (Loop)
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int n,a=0,b=1,c,i;
+    clrscr();
+
+    cout<<"Enter number of terms: ";
+    cin>>n;
+
+    cout<<"Fibonacci Series: ";
+
+    for(i=1;i<=n;i++)
+    {
+        cout<<a<<" ";
+        c=a+b;
+        a=b;
+        b=c;
+    }
+
+    getch();
+}
+
+Output
+
+Enter number of terms: 4
+
+Fibonacci Series: 0 1 1 2 
+
+18. GCD Using Euclidean Algorithm
+
+#include<iostream.h>
+#include<conio.h>
+
+void main()
+{
+    int a,b,temp,lcm;
+    clrscr();
+
+    cout<<"Enter two numbers: ";
+    cin>>a>>b;
+
+    int x=a,y=b;
+
+    while(b!=0)
+    {
+        temp=b;
+        b=a%b;
+        a=temp;
+    }
+
+    cout<<"GCD = "<<a;
+
+    lcm=(x*y)/a;
+
+    cout<<"\nLCM = "<<lcm;
+
+    getch();
+}
+
+Output
+
+Enter two numbers: 12 
+18
+GCD = 6
+LCM = 36
+
+19. Class and Object
+
+#include<iostream.h>
+#include<conio.h>
+
+class Student
+{
+public:
+    int roll;
+    char name[20];
+
+    void getData()
+    {
+        cout<<"Enter Roll No: ";
+        cin>>roll;
+
+        cout<<"Enter Name: ";
+        cin>>name;
+    }
+
+    void showData()
+    {
+        cout<<"\nRoll No: "<<roll;
+        cout<<"\nName: "<<name;
+    }
+};
+
+void main()
+{
+    Student s;
+
+    clrscr();
+
+    s.getData();
+    s.showData();
+
+    getch();
+}
+
+
+Output
+Enter Roll No: 14
+Enter Name: Anamika
+
+Roll No: 14
+Name: Anamika
+
+20. Constructor & Destructor
+
+#include<iostream.h>
+#include<conio.h>
+
+class Demo
+{
+public:
+    Demo()
+    {
+        cout<<"Default Constructor\n";
+    }
+
+    Demo(int x)
+    {
+        cout<<"Parameterized Constructor: "<<x<<"\n";
+    }
+
+    Demo(Demo &d)
+    {
+        cout<<"Copy Constructor\n";
+    }
+
+    ~Demo()
+    {
+        cout<<"Destructor Called";
+    }
+};
+
+void main()
+{
+    clrscr();
+
+    Demo d1;
+    Demo d2(3);
+    Demo d3=d1;
+
+    getch();
+}
+
+
+Output
+
+Default Constructor
+Parameterized Constructor: 3
+Copy Constructor
+Destructor Called
+Destructor Called
+Destructor Called
+
+21. Access Modifiers
+
+#include<iostream.h>
+#include<conio.h>
+
+class Demo
+{
+private:
+    int a;
+
+public:
+    void setData()
+    {
+        a=25;
+    }
+
+    void showData()
+    {
+        cout<<"Private Variable = "<<a;
+    }
+};
+
+void main()
+{
+    Demo d;
+
+    clrscr();
+
+    d.setData();
+    d.showData();
+
+    getch();
+}
+
+Output
+
+Private Variable = 25
+
+22. Encapsulation Example
+
+#include<iostream.h>
+#include<conio.h>
+
+class Employee
+{
+private:
+    int salary;
+
+public:
+    void setSalary(int s)
+    {
+        salary=s;
+    }
+
+    void getSalary()
+    {
+        cout<<"Salary = "<<salary;
+    }
+};
+
+void main()
+{
+    Employee e;
+
+    clrscr();
+
+    e.setSalary(30000);
+    e.getSalary();
+
+    getch();
+}
+
+
+Output
+Salary = 30000
+
+23 . Single Inheritance
+
+#include<iostream.h>
+#include<conio.h>
+
+class A
+{
+public:
+    void display()
+    {
+        cout<<"This is Base Class";
+    }
+};
+
+class B : public A
+{
+public:
+    void show()
+    {
+        cout<<"\nThis is Derived Class";
+    }
+};
+
+void main()
+{
+    clrscr();
+
+    B b1;
+    b1.display();
+    b2.show();
+
+    getch();
+}
+
+Output
+This is Base Class
+This is Derived Class
+
+
+24 . Multiple Inheritance
+
+#include<iostream.h>
+#include<conio.h>
+
+class A
+{
+public:
+    void display()
+    {
+        cout<<"Class A";
+    }
+};
+
+class B
+{
+public:
+    void show()
+    {
+        cout<<"\nClass B";
+    }
+};
+
+class C : public A, public B
+{
+};
+
+void main()
+{
+    clrscr();
+
+    C c1;
+    c1.display();
+    c1.show();
+
+    getch();
+}
+
+Output
+Class A
+Class B
+
+24 . Multilevel Inheritance
+
+#include<iostream.h>
+#include<conio.h>
+
+class vehicle
+{
+public:
+    void display()
+    {
+        cout<<"This is a vehicle";
+    }
+};
+
+class car : public vehicle
+{
+public:
+    void show()
+    {
+        cout<<"\nThis is a car";
+    }
+};
+
+class bmw: public car
+{
+public:
+    void print()
+    {
+        cout<<"\nThis is a BMW";
+    }
+};
+
+void main()
+{
+    clrscr();
+
+    bmw b1;
+    b1.display();
+    b1.show();
+    b1.print();
+
+    getch();
+}
+
+
+Output
+
+This is a vehicle
+
+This is a car
+
+This is a BMW
+
+25 . Hierarchical Inheritance
+
+#include<iostream.h>
+#include<conio.h>
+
+class A
+{
+public:
+    void display()
+    {
+        cout<<"Base Class";
+    }
+};
+
+class B : public A
+{
+};
+
+class C : public A
+{
+};
+
+void main()
+{
+    clrscr();
+
+    B obj1;
+    C obj2;
+
+    obj1.display();
+    cout<<"\n";
+    obj2.display();
+
+    getch();
+}
+
+
+Output
+
+Base Class
+Base Class
+
+26 . Hybrid Inheritance
+
+#include<iostream.h>
+#include<conio.h>
+
+class A
+{
+public:
+    void display()
+    {
+        cout<<"Base Class";
+    }
+};
+
+class B : public A
+{
+};
+
+class C : public A
+{
+};
+
+class D : public B
+{
+public:
+    void show()
+    {
+        cout<<"\nDerived Class";
+    }
+};
+
+void main()
+{
+    clrscr();
+
+    D obj;
+    obj.display();
+    obj.show();
+
+    getch();
+}
+
+
+Output
+Base Class
+Derived Class
+
+
+27 . Function Overloading
+
+\#include<iostream.h>
+#include<conio.h>
+
+class Demo
+{
+public:
+    void add(int a,int b)
+    {
+        cout<<"Sum = "<<a+b;
+    }
+
+    void add(int a,int b,int c)
+    {
+        cout<<"\nSum = "<<a+b+c;
+    }
+};
+
+void main()
+{
+    clrscr();
+
+    Demo d;
+    d.add(10,20);
+    d.add(10,20,30);
+
+    getch();
+}
+
+Output
+Sum = 30
+Sum = 60
+
+
+28 . Operator Overloading
+
+#include<iostream.h>
+#include<conio.h>
+
+class Demo
+{
+    int x;
+
+public:
+    Demo()
+    {
+        x=0;
+    }
+
+    Demo(int a)
+    {
+        x=a;
+    }
+
+    Demo operator +(Demo d)
+    {
+        Demo temp;
+        temp.x=x+d.x;
+        return temp;
+    }
+
+    void show()
+    {
+        cout<<"Sum = "<<x;
+    }
+};
+
+void main()
+{
+    clrscr();
+
+    Demo d1(10),d2(20),d3;
+
+    d3=d1+d2;
+    d3.show();
+
+    getch();
+}
+
+Output
+Sum = 30
+
+
+29. Function Overriding
+
+#include<iostream.h>
+#include<conio.h>
+
+class A
+{
+public:
+    void show()
+    {
+        cout<<"Base Class Function";
+    }
+};
+
+class B : public A
+{
+public:
+    void show()
+    {
+        cout<<"Derived Class Function";
+    }
+};
+
+void main()
+{
+    clrscr();
+
+    B obj;
+    obj.show();
+
+    getch();
+}
+
+Output
+
+Derived Class Function 
+
+30.Multilevel Inheritance
+
+#include<iostream.h>
+
+#include<conio.h>
+
+
+class vehicle{
+
+public:
+
+void v_show()
+
+{cout<<"This is a vehicle"<<endl<<endl;
+
+}};
+
+
+class scooter:public vehicle{
+
+public:
+
+void s_show()
+
+{cout<<"scooter is a vehicle"<<endl<<endl;
+
+}};
+
+
+class Activa : public scooter{
+
+public:
+
+void A_show()
+
+{cout<<" Activa is a brand of scooter"<<endl<<endl;
+
+}};
+
+void main()
+{
+
+ clrscr();
+
+ Activa a1;
+ 
+ a1.v_show();
+ 
+ a1.s_show();
+ 
+ a1.A_show();
+ P
+ cout<<"--> This is a multilevel inheritance";
+
+getch();
+
+}
+
+
+output
+
+This is a vehicle
+
+scooter is a vehicle
+
+Activa is a brand of scooter
+
+--> This is a multilevel inheritance
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
